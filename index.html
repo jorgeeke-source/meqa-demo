@@ -401,6 +401,8 @@ header .nav{position:relative}
 
 .gallery.five .prod:last-child{grid-column:1/-1}
 @media(min-width:760px){.gallery.five{grid-template-columns:repeat(6,minmax(0,1fr))}.gallery.five .prod{grid-column:span 2}.gallery.five .prod:nth-last-child(2){grid-column:2/span 2}.gallery.five .prod:last-child{grid-column:span 2}}
+
+.mapcard .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}.mapcard .map{min-height:300px}
 </style>
 </head>
 <body>
@@ -723,16 +725,7 @@ header .nav{position:relative}
     </form>
   </div>
   <div class="mapcard">
-    <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Edificio+580+Calle+Juan+R.+Mackay+Cerro+Ancon+Ciudad+de+Panama" target="_blank" rel="noopener" aria-label="Ver ubicación de MEQA GROUP en Google Maps">
-      <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <rect width="400" height="240" fill="#0f2150"/>
-        <path d="M180 240C210 200 250 190 290 170S350 130 400 128V240Z" fill="#0a1633" stroke="#00d3af" stroke-opacity=".35"/>
-        <g stroke="#1a3578" stroke-width="7" fill="none" stroke-linecap="round"><path d="M-10 70H410"/><path d="M-10 150H230"/><path d="M60-10V250"/><path d="M140-10V250"/><path d="M230-10V160"/><path d="M320-10V120"/><path d="M-10 20 200 130"/></g>
-        <g stroke="#7ff0d8" stroke-opacity=".12" stroke-width="1.5" fill="none"><path d="M-10 110H410"/><path d="M100-10V250"/><path d="M185-10V250"/><path d="M275-10V140"/><path d="M-10 190H190"/></g>
-        <circle class="pin-ring" cx="230" cy="110" r="26" fill="none" stroke="#f0606a" stroke-width="2"/>
-        <path d="M230 80c-10 0-18 8-18 18 0 14 18 34 18 34s18-20 18-34c0-10-8-18-18-18Z" fill="#f0606a"/><circle cx="230" cy="98" r="6" fill="#070f24"/>
-      </svg>
-    </a>
+    <div class="map"><iframe title="Mapa de ubicación de MEQA GROUP en Cerro Ancón, Ciudad de Panamá" src="https://www.google.com/maps?q=Edificio+580,+Calle+Juan+R.+Mackay,+Cerro+Ancon,+Ciudad+de+Panama&amp;hl=es&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
     <div class="info">
       <div class="eyebrow">Ubicación</div>
       <h3>Cerro Ancón, Ciudad de Panamá</h3>
