@@ -403,6 +403,15 @@ header .nav{position:relative}
 @media(min-width:760px){.gallery.five{grid-template-columns:repeat(6,minmax(0,1fr))}.gallery.five .prod{grid-column:span 2}.gallery.five .prod:nth-last-child(2){grid-column:2/span 2}.gallery.five .prod:last-child{grid-column:span 2}}
 
 .mapcard .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}.mapcard .map{min-height:300px}
+
+.card.reg{grid-column:1/-1;grid-template-columns:1fr 1.5fr;gap:28px;align-items:center}
+.reglist{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px}
+.reglist li{position:relative;padding:12px 14px 12px 40px;border:1px solid var(--line);border-radius:14px;background:rgba(7,15,36,.4);font-size:16px;color:var(--ink)}
+.reglist li:before{content:"";position:absolute;left:15px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--mint)}
+@media(max-width:900px){.card.reg{grid-template-columns:1fr;gap:18px}}
+@media(max-width:560px){.reglist{grid-template-columns:1fr}}
+
+.card.reg>div{display:grid;gap:12px;align-content:start}
 </style>
 </head>
 <body>
@@ -476,6 +485,22 @@ header .nav{position:relative}
       <svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M6 10h3l1.5-3 3 6 1.5-3H18M9 20h6M12 16v4"/></svg>
       <h3>Equipos biomédicos</h3>
       <p>Representación de fabricantes, suministro, instalación y mantenimiento en neonatología, soporte vital, salón de operaciones, mobiliario médico y refrigeración.</p>
+    </article>
+    <article class="card rise reg">
+      <div>
+        <svg class="ic" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13l2 2 4-4"/></svg>
+        <h3>Servicios regulatorios y asesoría técnica</h3>
+        <p>Trámites regulatorios y documentación técnica para el sector salud.</p>
+      </div>
+      <ul class="reglist">
+        <li>Registros sanitarios de medicamentos y cosméticos</li>
+        <li>Registro de insumos médicos</li>
+        <li>Licencias de farmacias</li>
+        <li>Fichas técnicas</li>
+        <li>Levantamiento de manuales</li>
+        <li>Asesorías técnicas</li>
+        <li>Inspecciones externas</li>
+      </ul>
     </article>
   </div>
 </section>
@@ -707,6 +732,7 @@ header .nav{position:relative}
       <p style="color:var(--ink-dim)">Un asesor responde su solicitud de cotización o asesoría técnica.</p>
       <div class="channels">
         <a class="channel" href="https://wa.me/50765177771" target="_blank" rel="noopener" style="text-decoration:none"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/></svg><div><b>WhatsApp</b>+507 6517-7771</div></a>
+        <a class="channel" href="https://wa.me/50766135900" target="_blank" rel="noopener" style="text-decoration:none"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/></svg><div><b>WhatsApp</b>+507 6613-5900</div></a>
         <a class="channel" href="mailto:info@meqagroup.com" style="text-decoration:none"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>Correo</b>info@meqagroup.com</div></a>
         <div class="channel"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Dirección</b>Calle Juan R. Mackay y calle Tomás Guardia, Edificio 580, Planta Baja, Cerro Ancón, Ancón, Ciudad de Panamá</div></div>
         <a class="channel" href="https://www.instagram.com/meqagroupsa/" target="_blank" rel="noopener" style="text-decoration:none"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg><div><b>Instagram</b>@meqagroupsa</div></a>
@@ -716,7 +742,7 @@ header .nav{position:relative}
       <label for="nom">Nombre y cargo<input id="nom" name="nom" autocomplete="name" placeholder="Ej.: Ing. biomédico, jefe de compras" required></label>
       <label for="inst">Institución<input id="inst" name="inst" autocomplete="organization"></label>
       <label for="area">Área de interés
-        <select id="area" name="area"><option>Equipos biomédicos</option><option>Insumos médicos</option><option>Medicamentos</option><option>Proyecto hospitalario o llave en mano</option><option>Otra / asesoría general</option></select>
+        <select id="area" name="area"><option>Equipos biomédicos</option><option>Insumos médicos</option><option>Medicamentos</option><option>Registros sanitarios y asesoría regulatoria</option><option>Proyecto hospitalario o llave en mano</option><option>Otra / asesoría general</option></select>
       </label>
       <label for="msg">Equipo o necesidad<textarea id="msg" name="msg" required></textarea></label>
       <button class="btn btn-coral" type="submit">Solicitar cotización por WhatsApp</button>
@@ -759,6 +785,7 @@ header .nav{position:relative}
         <li><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Calle Juan R. Mackay y calle Tomás Guardia, Edificio 580, Planta Baja, Cerro Ancón, Ancón, Ciudad de Panamá.</span></li>
         <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@meqagroup.com">info@meqagroup.com</a></li>
         <li><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/></svg><a href="https://wa.me/50765177771" target="_blank" rel="noopener">+507 6517-7771</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/></svg><a href="https://wa.me/50766135900" target="_blank" rel="noopener">+507 6613-5900</a></li>
         <li><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg><a href="https://www.instagram.com/meqagroupsa/" target="_blank" rel="noopener">@meqagroupsa</a></li>
       </ul>
     </div>
