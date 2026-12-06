@@ -397,6 +397,7 @@ header .nav{position:relative}
 @media(min-width:760px){.site-foot{padding-bottom:96px}}
 
 .proj-grid figure{aspect-ratio:4/3}.proj-grid.portrait figure{aspect-ratio:3/4}.proj-grid img{object-fit:cover;object-position:50% 40%}@media(max-width:760px){.proj-grid.portrait{grid-template-columns:repeat(2,minmax(0,1fr))}.proj-grid.portrait figure:last-child{grid-column:1/-1;aspect-ratio:4/3}}
+@media(max-width:760px){.proj-grid:not(.portrait) figure:last-child:nth-child(odd){grid-column:1/-1}}
 </style>
 </head>
 <body>
