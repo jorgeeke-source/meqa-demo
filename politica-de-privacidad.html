@@ -394,6 +394,12 @@ header .nav{position:relative}
 
 .site-foot{padding-bottom:104px}
 @media(min-width:760px){.site-foot{padding-bottom:96px}}
+
+.proj-grid figure{aspect-ratio:4/3}.proj-grid.portrait figure{aspect-ratio:3/4}.proj-grid img{object-fit:cover;object-position:50% 40%}@media(max-width:760px){.proj-grid.portrait{grid-template-columns:repeat(2,minmax(0,1fr))}.proj-grid.portrait figure:last-child{grid-column:1/-1;aspect-ratio:4/3}}
+@media(max-width:760px){.proj-grid:not(.portrait) figure:last-child:nth-child(odd){grid-column:1/-1}}
+
+.gallery.five .prod:last-child{grid-column:1/-1}
+@media(min-width:760px){.gallery.five{grid-template-columns:repeat(6,minmax(0,1fr))}.gallery.five .prod{grid-column:span 2}.gallery.five .prod:nth-last-child(2){grid-column:2/span 2}.gallery.five .prod:last-child{grid-column:span 2}}
 </style>
 </head>
 <body>
@@ -416,7 +422,7 @@ header .nav{position:relative}
   <p>En MEQA GROUP, S.A. cuidamos los datos personales de quienes nos contactan. Esta política explica qué datos recopilamos a través de este sitio web, para qué los usamos, con quién se comparten y cómo puede ejercer sus derechos.</p>
 
   <h2>1. Responsable del tratamiento</h2>
-  <div class="box"><p><strong style="color:var(--ink)">MEQA GROUP, S.A.</strong>, sociedad panameña.<br>Domicilio: Calle Juan R. Mackay y calle Tomás Guardia, Edificio 580, Cerro Ancón, Ancón, Ciudad de Panamá, República de Panamá.<br>Correo para asuntos de privacidad: <a href="mailto:info@meqagroup.com">info@meqagroup.com</a></p></div>
+  <div class="box"><p><strong style="color:var(--ink)">MEQA GROUP, S.A.</strong>, sociedad panameña, RUC 155764287-2-2025 DV 9.<br>Domicilio: Calle Juan R. Mackay y calle Tomás Guardia, Edificio 580, Planta Baja, Cerro Ancón, Ancón, Ciudad de Panamá, República de Panamá.<br>Correo para asuntos de privacidad: <a href="mailto:info@meqagroup.com">info@meqagroup.com</a></p></div>
 
   <h2>2. Marco legal</h2>
   <p>El tratamiento de sus datos se rige por la Ley 81 de 26 de marzo de 2019 sobre Protección de Datos Personales de la República de Panamá y por el Decreto Ejecutivo 285 de 28 de mayo de 2021 que la reglamenta.</p>
@@ -487,7 +493,7 @@ header .nav{position:relative}
     <div>
       <h4>Contacto</h4>
       <ul class="foot-contact">
-        <li><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Calle Juan R. Mackay y calle Tomás Guardia, Edificio 580, Cerro Ancón, Ancón, Ciudad de Panamá.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Calle Juan R. Mackay y calle Tomás Guardia, Edificio 580, Planta Baja, Cerro Ancón, Ancón, Ciudad de Panamá.</span></li>
         <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@meqagroup.com">info@meqagroup.com</a></li>
         <li><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/></svg><a href="https://wa.me/50765177771" target="_blank" rel="noopener">+507 6517-7771</a></li>
         <li><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg><a href="https://www.instagram.com/meqagroupsa/" target="_blank" rel="noopener">@meqagroupsa</a></li>
